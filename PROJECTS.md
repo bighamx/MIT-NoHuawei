@@ -133,10 +133,20 @@ Please add your project in the following format:
 
 ---
 
+#### [UsnExplorer](https://github.com/bighamx/UsnExplorer)
+- **描述 | Description**: NTFS USN 变更日志查看器。通过卷句柄 + FSCTL 读取日志，枚举 MFT 还原完整文件路径，百万级记录可筛选可排序。
+  NTFS USN change journal viewer. Reads the journal through a volume handle and FSCTL, reconstructs full file paths by enumerating the MFT, and filters/sorts millions of records.
+- **语言 | Language**: C#
+- **采用日期 | License Adopted**: 2026-09-17
+- **维护者 | Maintainer**: [@bighamx](https://github.com/bighamx)
+- **分类 | Category**: 🔒 安全 | Security
+
+---
+
 ### Statistics | 统计
 
-- **Total Projects | 项目总数**: 10
-- **Last Updated | 最后更新**: 2026-05-11
+- **Total Projects | 项目总数**: 11
+- **Last Updated | 最后更新**: 2026-09-17
 
 ---
 
