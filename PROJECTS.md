@@ -2,8 +2,8 @@
 
 ### 关于本列表 | About This List
 
-本页面列出了采用**选择性自由许可证 (SFL) v1.0** 的开源项目。通过使用 SFL，这些项目展示了他们对开源原则的承诺，同时行使排除特定实体的权利。
-This page lists open-source projects that have adopted the **Selective Freedom License (SFL) v1.0**. By using SFL, these projects demonstrate their commitment to open-source principles while exercising their right to exclude specific entities.
+本页面列出了采用**选择性自由许可证 (SFL) v1.0** 的项目。各项目的具体版本和第三方组件许可，以该项目当前 LICENSE 及相关声明为准。
+This page lists projects that have adopted the **Selective Freedom License (SFL) v1.0**. See each project’s license for its adopted version and third-party exceptions.
 
 ### 如何添加你的项目 | How to Add Your Project
 
@@ -25,6 +25,7 @@ Please add your project in the following format:
 - **描述 | Description**: 项目功能的简要说明 | Brief description of what your project does
 - **语言 | Language**: 主要编程语言 | Primary programming language(s)
 - **采用日期 | License Adopted**: YYYY-MM-DD
+- **许可证版本 | License Version**: SFL v1.0
 - **维护者 | Maintainer**: [@用户名 | @username](https://github.com/username)
 - **分类 | Category**: 🛠️ 开发工具 | Developer Tools
 ```
@@ -38,16 +39,19 @@ Please add your project in the following format:
   A real-time HTTP request debugging tool with SignalR-based live updates, custom response simulation, and elegant interface. Perfect for debugging webhooks, API callbacks, and third-party integrations.
 - **语言 | Language**: C#, ASP.NET Core
 - **采用日期 | License Adopted**: 2026-05-11
+- **许可证版本 | License Version**: SFL v1.0
 - **维护者 | Maintainer**: [@DUWENINK](https://github.com/DUWENINK)
 - **分类 | Category**: 🛠️ 开发工具 | Developer Tools
 
 ---
 
 #### [MIT-NoHuawei](https://github.com/bighamx/MIT-NoHuawei)
-- **描述 | Description**: Selective Freedom License (SFL) - 明确排除华为的新开源授权协议。
-  Selective Freedom License (SFL) - explicitly excludes Huawei.
+- **描述 | Description**: Selective Freedom License (SFL) - 排除华为及 Anthropic 的源代码可用许可证。
+  Selective Freedom License (SFL) - excludes Huawei and Anthropic.
 - **语言 | Language**: Markdown
 - **采用日期 | License Adopted**: 2026-05-11
+- **许可证版本 | License Version**: SFL v2.0
+- **升级日期 | Upgraded**: 2026-12-21
 - **维护者 | Maintainer**: [@bighamx](https://github.com/bighamx)
 - **分类 | Category**: 📚 库/框架 | Libraries/Frameworks
 
@@ -58,6 +62,8 @@ Please add your project in the following format:
   Windows 环境下查看进程 TCP 和 UDP 连接的工具。
 - **语言 | Language**: C#
 - **采用日期 | License Adopted**: 2026-05-11
+- **许可证版本 | License Version**: SFL v2.0
+- **升级日期 | Upgraded**: 2026-12-21
 - **维护者 | Maintainer**: [@bighamx](https://github.com/bighamx)
 - **分类 | Category**: 🔧 系统工具 | System Tools
 
@@ -68,6 +74,8 @@ Please add your project in the following format:
   面向 Windows 离线部署的 PaddleOCR 包装，支持 CPU/GPU 切换及 HTTP 服务。
 - **语言 | Language**: Python
 - **采用日期 | License Adopted**: 2026-05-11
+- **许可证版本 | License Version**: SFL v2.0
+- **升级日期 | Upgraded**: 2026-12-21
 - **维护者 | Maintainer**: [@bighamx](https://github.com/bighamx)
 - **分类 | Category**: 🤖 人工智能 | AI/ML
 
@@ -78,6 +86,8 @@ Please add your project in the following format:
   A script to add Cloudflare as a DDNS provider on Synology NAS.
 - **语言 | Language**: Shell
 - **采用日期 | License Adopted**: 2026-05-11
+- **许可证版本 | License Version**: SFL v2.0
+- **升级日期 | Upgraded**: 2026-12-21
 - **维护者 | Maintainer**: [@bighamx](https://github.com/bighamx)
 - **分类 | Category**: 🔧 系统工具 | System Tools
 
@@ -88,6 +98,8 @@ Please add your project in the following format:
   Windows build workflow for TestDisk and PhotoRec.
 - **语言 | Language**: C
 - **采用日期 | License Adopted**: 2026-05-11
+- **许可证版本 | License Version**: SFL v2.0
+- **升级日期 | Upgraded**: 2026-12-21
 - **维护者 | Maintainer**: [@bighamx](https://github.com/bighamx)
 - **分类 | Category**: 🔧 系统工具 | System Tools
 
@@ -98,6 +110,8 @@ Please add your project in the following format:
   C# wrapper library for Xiaomi MiService.
 - **语言 | Language**: C#
 - **采用日期 | License Adopted**: 2026-05-11
+- **许可证版本 | License Version**: SFL v2.0
+- **升级日期 | Upgraded**: 2026-12-21
 - **维护者 | Maintainer**: [@bighamx](https://github.com/bighamx)
 - **分类 | Category**: 📚 库/框架 | Libraries/Frameworks
 
@@ -108,6 +122,7 @@ Please add your project in the following format:
   A live streaming viewing platform.
 - **语言 | Language**: Vue
 - **采用日期 | License Adopted**: 2026-05-11
+- **许可证版本 | License Version**: SFL v1.0
 - **维护者 | Maintainer**: [@bighamx](https://github.com/bighamx)
 - **分类 | Category**: 🌐 Web 开发 | Web Development
 
@@ -118,6 +133,8 @@ Please add your project in the following format:
   Echarts Server-Side Rendering tools.
 - **语言 | Language**: JavaScript
 - **采用日期 | License Adopted**: 2026-05-11
+- **许可证版本 | License Version**: SFL v2.0
+- **升级日期 | Upgraded**: 2026-12-21
 - **维护者 | Maintainer**: [@bighamx](https://github.com/bighamx)
 - **分类 | Category**: 📊 数据可视化 | Data Visualization
 
@@ -128,6 +145,8 @@ Please add your project in the following format:
   Web backend management and remote control service based on .NET 8.
 - **语言 | Language**: C#
 - **采用日期 | License Adopted**: 2026-05-11
+- **许可证版本 | License Version**: SFL v2.0
+- **升级日期 | Upgraded**: 2026-12-21
 - **维护者 | Maintainer**: [@bighamx](https://github.com/bighamx)
 - **分类 | Category**: 🔧 系统工具 | System Tools
 
@@ -138,6 +157,8 @@ Please add your project in the following format:
   NTFS USN change journal viewer. Reads the journal through a volume handle and FSCTL, reconstructs full file paths by enumerating the MFT, and filters/sorts millions of records.
 - **语言 | Language**: C#
 - **采用日期 | License Adopted**: 2026-09-17
+- **许可证版本 | License Version**: SFL v2.0
+- **升级日期 | Upgraded**: 2026-12-21
 - **维护者 | Maintainer**: [@bighamx](https://github.com/bighamx)
 - **分类 | Category**: 🔒 安全 | Security
 
@@ -146,7 +167,7 @@ Please add your project in the following format:
 ### Statistics | 统计
 
 - **Total Projects | 项目总数**: 11
-- **Last Updated | 最后更新**: 2026-09-17
+- **Last Updated | 最后更新**: 2026-12-21
 
 ---
 
